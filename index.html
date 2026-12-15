@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chenran Shenzhang — 心理学与语言研究</title>
+  <meta name="description" content="Chenran Shenzhang 的个人学术主页 — 中国科学院心理学硕士，关注人类的认知压力和社会因素如何塑造语言的普遍性和多样性。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-grid" aria-hidden="true"></div>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Chenran Shenzhang Home">
+        <span class="brand-monogram">CS</span>
+        <span class="brand-name">Chenran Shenzhang</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link active" data-section="about" data-i18n="nav.about">关于</a>
+        <a href="#research" class="nav-link" data-section="research" data-i18n="nav.research">研究</a>
+        <a href="#publications" class="nav-link" data-section="publications" data-i18n="nav.publications">成果</a>
+        <a href="#background" class="nav-link" data-section="background" data-i18n="nav.background">履历</a>
+        <a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="open-ai-header" class="btn-ai-pill" type="button">
+          <span class="ai-spark" aria-hidden="true">✦</span>
+          <span data-i18n="nav.ai">AI 问答</span>
+        </button>
+
+        <button id="lang-toggle" class="icon-pill" type="button" aria-label="Switch Language">
+          <span class="lang-item lang-active" data-lang-label="zh">中</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-item" data-lang-label="en">EN</span>
+        </button>
+
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle Color Theme" title="切换浅色/深色主题">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section id="about" class="hero section">
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-content reveal">
+            <div class="status-badge">
+              <span class="status-pulse"></span>
+              <span data-i18n="hero.affiliation">中国科学院 · 心理学理学硕士</span>
+            </div>
+
+            <h1 class="hero-title">Chenran Shenzhang</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              计算心理语言学 · 交际效率 · 信息论与文化传递
+            </p>
+
+            <p class="hero-bio" data-i18n="hero.bio">
+              我关注人类的认知压力和社会因素如何塑造语言的普遍性和多样性
+            </p>
+
+            <div class="hero-cta">
+              <button id="open-ai-hero" class="btn btn-primary" type="button">
+                <span class="ai-spark" aria-hidden="true">✦</span>
+                <span data-i18n="hero.aiBtn">向 AI 了解我的研究</span>
+              </button>
+              <a href="#publications" class="btn btn-secondary" data-i18n="hero.pubBtn">浏览论文成果</a>
+              <button id="copy-email-hero" class="btn btn-ghost" type="button">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                <span data-i18n="hero.copyEmail">复制邮箱</span>
+              </button>
+            </div>
+
+            <div class="interests-wrap">
+              <span class="micro-label" data-i18n="hero.interestsLabel">核心研究兴趣</span>
+              <div class="chip-list">
+                <span class="chip" data-i18n="interest.1">语言加工与适应</span>
+                <span class="chip" data-i18n="interest.2">交际效率</span>
+                <span class="chip" data-i18n="interest.3">信息论</span>
+                <span class="chip" data-i18n="interest.4">语言学习与演变</span>
+                <span class="chip" data-i18n="interest.5">计算与实验研究方法</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-aside reveal">
+            <div class="avatar-showcase">
+              <div class="avatar-frame">
+                <img
+                  src="assets/avatar-cartoon.jpg"
+                  alt="Chenran Shenzhang"
+                  class="avatar-img"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean Academic Snapshot Bar -->
+        <div class="snapshot-bar reveal" aria-label="Academic Highlights">
+          <div class="snapshot-item">
+            <span class="snapshot-num mono">05</span>
+            <div class="snapshot-copy">
+              <strong data-i18n="stat.pubTitle">学术论文与会议</strong>
+              <span data-i18n="stat.pubDesc">含 Psychological Review 在线优先发表</span>
+            </div>
+          </div>
+          <div class="snapshot-item">
+            <span class="snapshot-num mono">03</span>
+            <div class="snapshot-copy">
+              <strong data-i18n="stat.projTitle">核心科研课题</strong>
+              <span data-i18n="stat.projDesc">语料库计算、叙事传递与情绪整合</span>
+            </div>
+          </div>
+          <div class="snapshot-item">
+            <span class="snapshot-num mono">3.95</span>
+            <div class="snapshot-copy">
+              <strong data-i18n="stat.gpaTitle">硕士学业 GPA / 4.0</strong>
+              <span data-i18n="stat.gpaDesc">中国科学院 · 2023–2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono" data-i18n="research.kicker">01 / RESEARCH</span>
+          <h2 class="section-title" data-i18n="research.title">代表性科研项目与学位论文</h2>
+        </div>
+
+        <div class="research-stack">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-index mono">01</div>
+              <div class="project-heading">
+                <div class="project-badges">
+                  <span class="pill pill-accent" data-i18n="proj1.type">硕士学位论文</span>
+                  <span class="pill pill-muted" data-i18n="proj1.collab">导师：李赢 研究员</span>
+                </div>
+                <h3 class="project-title">How Do Communicative Pressures Shape Information Content in Natural Language</h3>
+              </div>
+              <button
+                class="ask-card-btn"
+                type="button"
+                data-ai-prompt-zh="请详细介绍一下硕士论文《How Do Communicative Pressures Shape Information Content in Natural Language》的研究问题、方法和核心发现。"
+                data-ai-prompt-en="Please explain Chenran's Master's thesis 'How Do Communicative Pressures Shape Information Content in Natural Language' — its aims, methods, and key findings."
+              >
+                <span>✦</span>
+                <span data-i18n="research.askAi">问 AI 解读</span>
+              </button>
+            </div>
+
+            <div class="project-columns">
+              <div class="project-col">
+                <h4 data-i18n="label.aims">研究目标</h4>
+                <p data-i18n="proj1.aims">
+                  探究交际压力如何影响自然语言中的信息内容分布。
+                </p>
+              </div>
+              <div class="project-col">
+                <h4 data-i18n="label.methods">研究方法</h4>
+                <p data-i18n="proj1.methods">
+                  利用 COHA 历时语料库开展大规模分析；结合 GPT-2 与分年代 3-gram 语言模型计算词惊奇度（Word Surprisal）等信息论指标；借助词向量量化语义相似度并追踪历时语义演变；设计并实施了语言传递（Language Transmission）行为实验。
+                </p>
+              </div>
+              <div class="project-col">
+                <h4 data-i18n="label.findings">核心发现</h4>
+                <p data-i18n="proj1.findings">
+                  揭示了词长、词频与信息量之间的系统性关联；证明在语言演变过程中词汇可预测性发生变化，且在更高交际压力下信息分布更加均匀。
+                </p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span>COHA 历时语料库</span>
+              <span>GPT-2 Surprisal</span>
+              <span>3-gram LMs</span>
+              <span>Word Embeddings</span>
+              <span>Language Transmission</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-index mono">02</div>
+              <div class="project-heading">
+                <div class="project-badges">
+                  <span class="pill pill-accent" data-i18n="proj3.type">在研合作项目</span>
+                  <span class="pill pill-muted" data-i18n="proj3.collab">合作者：Prof. Ying Li, Prof. Fritz Breithaupt, Dr. Devin Wright</span>
+                </div>
+                <h3 class="project-title">How Do Younger and Older Adults Differ in Narrative Transmission</h3>
+              </div>
+              <button
+                class="ask-card-btn"
+                type="button"
+                data-ai-prompt-zh="请解读在研项目《How Do Younger and Older Adults Differ in Narrative Transmission》，年轻人和老年人在叙事复述中有什么差异？"
+                data-ai-prompt-en="Explain the ongoing project 'How Do Younger and Older Adults Differ in Narrative Transmission' and how younger vs. older adults differ in narrative retelling."
+              >
+                <span>✦</span>
+                <span data-i18n="research.askAi">问 AI 解读</span>
+              </button>
+            </div>
+
+            <div class="project-columns">
+              <div class="project-col">
+                <h4 data-i18n="label.aims">研究目标</h4>
+                <p data-i18n="proj3.aims">
+                  探究年龄相关的认知差异如何影响叙事传递过程中信息的保留、转化与组织。
+                </p>
+              </div>
+              <div class="project-col">
+                <h4 data-i18n="label.methods">研究方法</h4>
+                <p data-i18n="proj3.methods">
+                  构建了多维分析框架，在词汇、语义和情绪三个层面上量化信息转化；应用自然语言处理、语义嵌入和语言模型测算信息保留度与多样性；构建信息论指标以刻画叙事结构特征。
+                </p>
+              </div>
+              <div class="project-col">
+                <h4 data-i18n="label.findings">核心发现</h4>
+                <p data-i18n="proj3.findings">
+                  （1）信息保留：老年人的复述文本更长，在词汇和语义层面保留了更多原始信息，并更好地保留了情绪内容，同时并未引入更高比例的新增信息。（2）语言风格：在词汇多样性与平均惊奇度上未发现显著的年龄差异。
+                </p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span>Narrative Transmission</span>
+              <span>Cognitive Aging</span>
+              <span>NLP &amp; Semantic Embeddings</span>
+              <span>Information Theory</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-index mono">03</div>
+              <div class="project-heading">
+                <div class="project-badges">
+                  <span class="pill pill-warm" data-i18n="proj2.type">本科学位论文</span>
+                  <span class="pill pill-muted" data-i18n="proj2.collab">合作导师：李赢 研究员</span>
+                  <span class="pill pill-outline" data-i18n="proj2.funding">中国科学院心理研究所本科生科研资助（¥6,000）</span>
+                </div>
+                <h3 class="project-title">How Do People Aggregate Their Affective Experiences</h3>
+              </div>
+              <button
+                class="ask-card-btn"
+                type="button"
+                data-ai-prompt-zh="请介绍一下本科论文《How Do People Aggregate Their Affective Experiences》中关于峰终效应和情绪整合的研究内容。"
+                data-ai-prompt-en="Summarize Chenran's Bachelor's thesis 'How Do People Aggregate Their Affective Experiences', including the peak-end effect and link to depression."
+              >
+                <span>✦</span>
+                <span data-i18n="research.askAi">问 AI 解读</span>
+              </button>
+            </div>
+
+            <div class="project-columns">
+              <div class="project-col">
+                <h4 data-i18n="label.aims">研究目标</h4>
+                <p data-i18n="proj2.aims">
+                  探究个体如何将日常情绪体验整合为整体评价，以及这一过程与主观幸福感和抑郁情绪的关系。
+                </p>
+              </div>
+              <div class="project-col">
+                <h4 data-i18n="label.methods">研究方法</h4>
+                <p data-i18n="proj2.methods">
+                  结合经验取样法（ESM）、情绪回忆任务与纵向数据分析，考察个体在连续两天内整合日常情绪体验并形成整体评价的机制。
+                </p>
+              </div>
+              <div class="project-col">
+                <h4 data-i18n="label.findings">核心发现</h4>
+                <p data-i18n="proj2.findings">
+                  在情绪评价中发现了峰终效应（Peak-End Effect），并揭示了情绪整合方式上的个体差异与抑郁严重程度相关。
+                </p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span>Experience Sampling (ESM)</span>
+              <span>Emotional Recall</span>
+              <span>Longitudinal Analysis</span>
+              <span>Peak-End Rule</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications & Conferences -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker mono" data-i18n="pub.kicker">02 / PUBLICATIONS</span>
+            <h2 class="section-title" data-i18n="pub.title">发表论文与学术会议</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter publications">
+            <button class="filter-btn active" data-filter="all" type="button" data-i18n="pub.filterAll">全部 (5)</button>
+            <button class="filter-btn" data-filter="paper" type="button" data-i18n="pub.filterPapers">期刊与手稿 (3)</button>
+            <button class="filter-btn" data-filter="conference" type="button" data-i18n="pub.filterConf">学术会议 (2)</button>
+          </div>
+        </div>
+
+        <div class="pub-stack" id="pub-list">
+          <!-- Pub 1 -->
+          <article class="pub-card reveal" data-category="paper">
+            <div class="pub-year mono">2026</div>
+            <div class="pub-main">
+              <div class="pub-badges">
+                <span class="pill pill-accent">Psychological Review</span>
+                <span class="pill pill-outline" data-i18n="pub.advance">在线优先发表</span>
+              </div>
+              <p class="pub-citation">
+                Li, Y., Zhao, W. J., Luan, S., Lin, Z., Fang, J., <strong>Shenzhang, C.</strong>, Chen, M., &amp; Hills, T. (2026). Older yet faster: Representational development explains accelerated semantic processing in older adults. <em>Psychological Review</em>. Advance online publication.
+              </p>
+              <div class="pub-actions">
+                <a href="https://dx.doi.org/10.1037/rev0000652" target="_blank" rel="noopener noreferrer" class="action-link">
+                  DOI: 10.1037/rev0000652 ↗
+                </a>
+                <button class="action-btn copy-cite-btn" type="button" data-citation="Li, Y., Zhao, W. J., Luan, S., Lin, Z., Fang, J., Shenzhang, C., Chen, M., &amp; Hills, T. (2026). Older yet faster: Representational development explains accelerated semantic processing in older adults. Psychological Review. Advance online publication. https://dx.doi.org/10.1037/rev0000652" data-i18n="pub.copyCite">
+                  复制引用
+                </button>
+                <button
+                  class="action-btn action-btn-ai ask-card-btn"
+                  type="button"
+                  data-ai-prompt-zh="请帮我简要介绍发表在 Psychological Review 的论文《Older yet faster: Representational development explains accelerated semantic processing in older adults》以及它在 Chenran 研究体系中的位置。"
+                  data-ai-prompt-en="Briefly introduce the Psychological Review paper 'Older yet faster: Representational development explains accelerated semantic processing in older adults' and how it fits into Chenran's research profile."
+                >
+                  ✦ <span data-i18n="pub.askAi">AI 速读</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pub 2 -->
+          <article class="pub-card reveal" data-category="paper">
+            <div class="pub-year mono">2026</div>
+            <div class="pub-main">
+              <div class="pub-badges">
+                <span class="pill pill-warm" data-i18n="pub.firstAuthor">第一作者</span>
+                <span class="pill pill-outline" data-i18n="pub.inPrep">手稿准备中</span>
+              </div>
+              <p class="pub-citation">
+                <strong>ShenZhang, C. R.</strong>, Qu, Q. Q., Luan, S. H., &amp; Li, Y. (2026). Lexical Innovations Become More Predictable as They Become Established. <em>Manuscript in preparation</em>.
+              </p>
+              <div class="pub-actions">
+                <button class="action-btn copy-cite-btn" type="button" data-citation="ShenZhang, C. R., Qu, Q. Q., Luan, S. H., &amp; Li, Y. (2026). Lexical Innovations Become More Predictable as They Become Established. Manuscript in preparation." data-i18n="pub.copyCite">
+                  复制引用
+                </button>
+                <button
+                  class="action-btn action-btn-ai ask-card-btn"
+                  type="button"
+                  data-ai-prompt-zh="请介绍第一作者在写手稿《Lexical Innovations Become More Predictable as They Become Established》的研究主题与背景。"
+                  data-ai-prompt-en="Tell me about the first-author manuscript 'Lexical Innovations Become More Predictable as They Become Established' and how it connects to Chenran's language evolution work."
+                >
+                  ✦ <span data-i18n="pub.askAi">AI 速读</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pub 3 -->
+          <article class="pub-card reveal" data-category="paper">
+            <div class="pub-year mono">2025</div>
+            <div class="pub-main">
+              <div class="pub-badges">
+                <span class="pill pill-accent">PsyCh Journal</span>
+                <span class="pill pill-outline">Vol. 14, pp. 940–951</span>
+              </div>
+              <p class="pub-citation">
+                Wu, B. Z., Liu, J., Li, Y., <strong>Shen-Zhang, C. R.</strong>, &amp; Luan, S. H. (2025). Enhancing the Cohesion and Influence of Minority Opinions through Clustering: A Social Network Experiment. <em>PsyCh Journal</em>, 14, 940–951.
+              </p>
+              <div class="pub-actions">
+                <button class="action-btn copy-cite-btn" type="button" data-citation="Wu, B. Z., Liu, J., Li, Y., Shen-Zhang, C. R., &amp; Luan, S. H. (2025). Enhancing the Cohesion and Influence of Minority Opinions through Clustering: A Social Network Experiment. PsyCh Journal, 14, 940–951." data-i18n="pub.copyCite">
+                  复制引用
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Conf 1 -->
+          <article class="pub-card reveal" data-category="conference">
+            <div class="pub-year mono">2026</div>
+            <div class="pub-main">
+              <div class="pub-badges">
+                <span class="pill pill-warm" data-i18n="pub.firstAuthor">第一作者</span>
+                <span class="pill pill-outline" data-i18n="pub.confTag">会议报告</span>
+              </div>
+              <p class="pub-citation">
+                <strong>Shen-Zhang, C. R.</strong>, &amp; Li, Y. (2026). How Communicative Pressure Shape Information Content in Natural Language. <em>14th Conference for Chinese Psychologists</em>, The Chinese University of Hong Kong, Shenzhen, China.
+              </p>
+              <div class="pub-actions">
+                <button class="action-btn copy-cite-btn" type="button" data-citation="Shen-Zhang, C. R., &amp; Li, Y. (2026). How Communicative Pressure Shape Information Content in Natural Language. 14th Conference for Chinese Psychologists, The Chinese University of Hong Kong, Shenzhen, China." data-i18n="pub.copyCite">
+                  复制引用
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Conf 2 -->
+          <article class="pub-card reveal" data-category="conference">
+            <div class="pub-year mono">2023</div>
+            <div class="pub-main">
+              <div class="pub-badges">
+                <span class="pill pill-warm" data-i18n="pub.firstAuthor">第一作者</span>
+                <span class="pill pill-outline" data-i18n="pub.confTag">会议报告</span>
+              </div>
+              <p class="pub-citation">
+                <strong>Shen-Zhang, C. R.</strong>, &amp; Li, Y. (2023). How People Aggregate Emotional Experiences: An Exploration of the Peak-End Rule. <em>Fourth Annual Meeting of the Decision Psychology Division, Chinese Psychological Society</em>, Xinjiang, China.
+              </p>
+              <div class="pub-actions">
+                <button class="action-btn copy-cite-btn" type="button" data-citation="Shen-Zhang, C. R., &amp; Li, Y. (2023). How People Aggregate Emotional Experiences: An Exploration of the Peak-End Rule. Fourth Annual Meeting of the Decision Psychology Division, Chinese Psychological Society, Xinjiang, China." data-i18n="pub.copyCite">
+                  复制引用
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Background Bento: Education, Awards & Skills -->
+    <section id="background" class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono" data-i18n="bg.kicker">03 / BACKGROUND</span>
+          <h2 class="section-title" data-i18n="bg.title">教育履历、荣誉奖项与技术栈</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Education Card (Spans left column) -->
+          <div class="bento-card bento-edu reveal">
+            <h3 class="bento-heading" data-i18n="edu.title">教育背景</h3>
+
+            <div class="edu-timeline">
+              <div class="edu-entry">
+                <div class="edu-header">
+                  <div>
+                    <h4 data-i18n="edu.cas">中国科学院</h4>
+                    <p class="edu-degree" data-i18n="edu.casDegree">心理学理学硕士</p>
+                  </div>
+                  <div class="edu-meta">
+                    <span class="mono">2023.09 – 2026.06</span>
+                    <span data-i18n="edu.beijing">中国 · 北京</span>
+                  </div>
+                </div>
+                <div class="gpa-chip mono">GPA 3.95 / 4.0</div>
+                <div class="course-block">
+                  <span class="micro-label" data-i18n="edu.modules">核心课程与成绩</span>
+                  <div class="course-chips">
+                    <span>Behavioral Decision Making <em>96</em></span>
+                    <span>Psychology of Aging <em>95</em></span>
+                    <span>Psychological Research Methods <em>94</em></span>
+                    <span>Current Advances in Psychological Research <em>93</em></span>
+                    <span>Advanced Psychological Statistics <em>88</em></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="edu-entry">
+                <div class="edu-header">
+                  <div>
+                    <h4 data-i18n="edu.nnu">南京师范大学</h4>
+                    <p class="edu-degree" data-i18n="edu.nnuDegree">心理学理学学士</p>
+                  </div>
+                  <div class="edu-meta">
+                    <span class="mono">2019.09 – 2023.06</span>
+                    <span data-i18n="edu.nanjing">中国 · 南京</span>
+                  </div>
+                </div>
+                <div class="gpa-chip mono">GPA 4.0 / 5.0</div>
+                <div class="course-block">
+                  <span class="micro-label" data-i18n="edu.modules">核心课程与成绩</span>
+                  <div class="course-chips">
+                    <span>Cognitive Psychology <em>97</em></span>
+                    <span>Mathematics <em>96</em></span>
+                    <span>Psychological Statistics <em>95</em></span>
+                    <span>Experimental Psychology <em>86</em></span>
+                    <span>Psychometrics <em>82</em></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Awards Card -->
+          <div class="bento-card reveal">
+            <h3 class="bento-heading" data-i18n="awards.title">奖学金与荣誉</h3>
+            <ul class="awards-list">
+              <li>
+                <div>
+                  <strong data-i18n="award.1">二等学业奖学金</strong>
+                  <span data-i18n="award.1org">中国科学院</span>
+                </div>
+                <span class="mono award-year">2024</span>
+              </li>
+              <li>
+                <div>
+                  <strong data-i18n="award.2">一等学业奖学金</strong>
+                  <span data-i18n="award.2org">南京师范大学</span>
+                </div>
+                <span class="mono award-year">2019–2023</span>
+              </li>
+              <li>
+                <div>
+                  <strong data-i18n="award.3">二等学业奖学金</strong>
+                  <span data-i18n="award.3org">南京师范大学</span>
+                </div>
+                <span class="mono award-year">2019–2023</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Skills Card -->
+          <div class="bento-card reveal">
+            <h3 class="bento-heading" data-i18n="skills.title">专业技能与语言</h3>
+            <div class="skill-section">
+              <span class="micro-label" data-i18n="skills.progTitle">编程与数据分析</span>
+              <p class="skill-note" data-i18n="skills.progDesc">
+                熟练使用 Python 与 R 进行数据分析与可视化；熟练使用 E-prime 进行心理学行为实验编程。
+              </p>
+              <div class="tag-row">
+                <span>Python</span>
+                <span>R</span>
+                <span>E-prime</span>
+                <span>NLP &amp; Language Models</span>
+                <span>Data Visualization</span>
+              </div>
+            </div>
+            <div class="skill-section">
+              <span class="micro-label" data-i18n="skills.langTitle">语言能力</span>
+              <div class="tag-row">
+                <span data-i18n="skills.zh">中文（母语）</span>
+                <span data-i18n="skills.en">英语（流利 · 雅思 7 分）</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <span class="section-kicker mono" data-i18n="contact.kicker">04 / CONTACT</span>
+            <h2 class="section-title" data-i18n="contact.title">欢迎科研合作与学术交流</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              如果你对语言加工、交际效率、叙事传递或计算心理语言学感兴趣，欢迎通过邮件与我联系，或直接向页面上的 AI 助手了解我的研究。
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:shenzhangchenran@gmail.com" class="btn btn-primary">
+              shenzhangchenran@gmail.com
+            </a>
+            <button id="copy-email-footer" class="btn btn-secondary" type="button" data-i18n="contact.copy">
+              复制邮箱地址
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Chenran Shenzhang</span>
+      <span class="footer-note" data-i18n="footer.note">心理学 · 语言加工 · 信息论 · Powered by Gemini 4</span>
+    </div>
+  </footer>
+
+  <!-- Floating AI Assistant Trigger -->
+  <button id="ai-fab" class="ai-fab" type="button" aria-label="Open Research AI Assistant">
+    <span class="ai-spark">✦</span>
+    <span class="ai-fab-label" data-i18n="ai.fab">问 AI 关于我的研究</span>
+  </button>
+
+  <!-- Gemini Research Assistant Slide-over Drawer -->
+  <div id="ai-backdrop" class="ai-backdrop" aria-hidden="true"></div>
+  <aside id="ai-drawer" class="ai-drawer" role="dialog" aria-modal="true" aria-labelledby="ai-drawer-title" aria-hidden="true">
+    <div class="ai-drawer-header">
+      <div>
+        <div class="ai-title-row">
+          <span class="ai-spark">✦</span>
+          <h2 id="ai-drawer-title" data-i18n="ai.title">研究问答助手</h2>
+        </div>
+        <div class="ai-status-row">
+          <span id="ai-status-dot" class="ai-status-dot"></span>
+          <span id="ai-status-text" class="ai-status-text mono">检测中...</span>
+        </div>
+      </div>
+      <div class="ai-header-controls">
+        <button id="ai-reset" class="icon-btn" type="button" title="新对话" aria-label="New conversation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        </button>
+        <button id="ai-close" class="icon-btn" type="button" title="关闭" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="ai-messages" class="ai-messages" aria-live="polite"></div>
+
+    <div class="ai-starters" id="ai-starters">
+      <button class="starter-chip" type="button" data-starter="0" data-i18n="ai.starter1">用 30 秒概括你的核心研究方向</button>
+      <button class="starter-chip" type="button" data-starter="1" data-i18n="ai.starter2">老年人和年轻人的叙事传递有何不同？</button>
+      <button class="starter-chip" type="button" data-starter="2" data-i18n="ai.starter3">你在语言模型与实验方法上有哪些技能？</button>
+    </div>
+
+    <form id="ai-form" class="ai-form">
+      <input
+        id="ai-input"
+        type="text"
+        autocomplete="off"
+        placeholder="输入关于论文、研究方法或学术合作的问题..."
+        data-i18n-placeholder="ai.placeholder"
+      />
+      <button id="ai-send" class="btn-send" type="submit" aria-label="Send message">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+      </button>
+    </form>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
